@@ -1,5 +1,6 @@
 <div align="center">
 <h1>Hi there 👋</h1>
+</div>
 
 ## 🔬 Research Interests
 1. Deep Learning — neural architecture design, optimization, generative models (diffusion, GANs, VAEs)
@@ -34,6 +35,5 @@ Git · Conda · VS Code · LaTeX
 ### Research Areas
 Diffusion Models · Differential Privacy · Generative Models · Tabular ML
 
-</div>
-
-📫 How to reach me **ruheyun@qq.com**
+## 📫 How to reach me 
+Email：**ruheyun@qq.com**
